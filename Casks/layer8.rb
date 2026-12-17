@@ -1,6 +1,6 @@
 cask "layer8" do
-  version "1.3.7"
-  sha256 "6bd36fb7f73f6052efd6a0e1a12c668f16b565957a745abd6f3d4775eceaff0b"
+  version "1.3.8"
+  sha256 "446f5df0688f4e88202bc3634073bffee106da40e0996f60ffb9e5771a448f1f"
 
   url "https://github.com/crashPopeye/layer8/releases/download/v#{version}/layer8_#{version}_universal.dmg"
   name "layer8"
